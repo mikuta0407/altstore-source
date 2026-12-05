@@ -188,6 +188,22 @@
       },
       "versions": [
         {
+          "version": "0.1.1",
+          "buildVersion": "1648",
+          "date": "2026-12-05T15:11:47Z",
+          "localizedDescription": "横幅の広い iPhone(iPhone Duo を開いた状態や、Pro Max の横向き)で、ホームからプレイリスト・アルバム・アーティストなどに入れなかった問題を直しました。",
+          "downloadURL": "https://github.com/mikuta0407/altstore-source/releases/download/subdeck-0.1.1-1648/manifest.json",
+          "assetURLs": {
+            "manifest": "https://github.com/mikuta0407/altstore-source/releases/download/subdeck-0.1.1-1648/manifest.json",
+            "signature": "https://github.com/mikuta0407/altstore-source/releases/download/subdeck-0.1.1-1648/signature",
+            "5b67741d-09b2-3532-a863-01ae643f3cdd": "https://github.com/mikuta0407/altstore-source/releases/download/subdeck-0.1.1-1648/5b67741d-09b2-3532-a863-01ae643f3cdd.ipa",
+            "7daae07d-2a5c-31cf-8102-32e49c61306f": "https://github.com/mikuta0407/altstore-source/releases/download/subdeck-0.1.1-1648/7daae07d-2a5c-31cf-8102-32e49c61306f.ipa",
+            "bd9c2074-e745-3cfa-b9cd-bbe887821ec9": "https://github.com/mikuta0407/altstore-source/releases/download/subdeck-0.1.1-1648/bd9c2074-e745-3cfa-b9cd-bbe887821ec9.ipa"
+          },
+          "size": 7250686,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.1.0",
           "buildVersion": "1647",
           "date": "2026-11-06T14:01:36Z",
