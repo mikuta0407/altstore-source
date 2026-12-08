@@ -85,6 +85,23 @@
       },
       "versions": [
         {
+          "version": "0.7.0",
+          "buildVersion": "193",
+          "date": "2026-12-08T23:22:50Z",
+          "localizedDescription": "・Mac の画面共有に対応しました（iOS 26 以降）。高パフォーマンス（HEVC 4:4:4、音声つき、端末に合わせた画面）と標準モードに対応し、英数／かなキー、ピンチ・回転などのトラックパッドジェスチャー、画像を含むクリップボードも使えます\n・近くのコンピューター: 同じネットワークの Mac や SSH サーバーを見つけて、そのまま接続先に追加できます\n・保存したパスワードや鍵を使う前に、Face ID / Touch ID で確認できるようになりました（設定 › セキュリティ）\n・接続先一覧を、RDP・SSH・画面共有の種類ごとに絞り込めるようになりました\n・セッションメニューに通信状況（フレームレート、受信量、遅延など）を表示します\n・iCloud 同期（設定でオンにしたときだけ）: 接続先とプロキシを、同じ Apple アカウントの iPhone・iPad と同期できるようになりました。パスワード、SSH の鍵とパスフレーズも、それぞれ iCloud キーチェーンで同期するかを選べます\n・SSH: tmux のソケット名（tmux -L）を接続先ごとに設定できるようになりました。「すべてのソケットから探す」をオンにすると、-L で分けたサーバーのセッションも一覧に出ます",
+          "downloadURL": "https://github.com/mikuta0407/altstore-source/releases/download/mremote-0.7.0-193/manifest.json",
+          "assetURLs": {
+            "manifest": "https://github.com/mikuta0407/altstore-source/releases/download/mremote-0.7.0-193/manifest.json",
+            "signature": "https://github.com/mikuta0407/altstore-source/releases/download/mremote-0.7.0-193/signature",
+            "3173d6dd-ba27-3629-bdf2-a71c1445aaa4": "https://github.com/mikuta0407/altstore-source/releases/download/mremote-0.7.0-193/3173d6dd-ba27-3629-bdf2-a71c1445aaa4.ipa",
+            "599576e2-03cb-3ab1-b808-a5d5b2acd707": "https://github.com/mikuta0407/altstore-source/releases/download/mremote-0.7.0-193/599576e2-03cb-3ab1-b808-a5d5b2acd707.ipa",
+            "74b977f0-e5f4-3951-83cf-2e1ff15fd322": "https://github.com/mikuta0407/altstore-source/releases/download/mremote-0.7.0-193/74b977f0-e5f4-3951-83cf-2e1ff15fd322.ipa",
+            "adc9664c-7dd8-3c25-a2d7-fea8f75ffdcf": "https://github.com/mikuta0407/altstore-source/releases/download/mremote-0.7.0-193/adc9664c-7dd8-3c25-a2d7-fea8f75ffdcf.ipa"
+          },
+          "size": 6382165,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.2",
           "buildVersion": "186",
           "date": "2026-11-18T01:53:57Z",
