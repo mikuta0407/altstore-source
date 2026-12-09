@@ -318,6 +318,23 @@
       },
       "versions": [
         {
+          "version": "0.2",
+          "buildVersion": "72",
+          "date": "2026-12-09T00:21:43Z",
+          "localizedDescription": "・起動時に「前回の状態から再開する」か「起動し直す」かを選べるようにしました（設定でオフにできます）\n・メニューボタンなどの列が表示されなくなることがある不具合を修正しました",
+          "downloadURL": "https://github.com/mikuta0407/altstore-source/releases/download/np21i-0.2-72/manifest.json",
+          "assetURLs": {
+            "manifest": "https://github.com/mikuta0407/altstore-source/releases/download/np21i-0.2-72/manifest.json",
+            "signature": "https://github.com/mikuta0407/altstore-source/releases/download/np21i-0.2-72/signature",
+            "27a25c9d-6f05-3cda-93d4-ef4f35415a27": "https://github.com/mikuta0407/altstore-source/releases/download/np21i-0.2-72/27a25c9d-6f05-3cda-93d4-ef4f35415a27.ipa",
+            "ab954131-fd8a-3145-92cf-5d2c81d49a64": "https://github.com/mikuta0407/altstore-source/releases/download/np21i-0.2-72/ab954131-fd8a-3145-92cf-5d2c81d49a64.ipa",
+            "bb0a950e-1b03-3c4c-9874-6cc6efd4efa5": "https://github.com/mikuta0407/altstore-source/releases/download/np21i-0.2-72/bb0a950e-1b03-3c4c-9874-6cc6efd4efa5.ipa",
+            "f3a159e5-6667-31b8-b49d-46ad100c27b0": "https://github.com/mikuta0407/altstore-source/releases/download/np21i-0.2-72/f3a159e5-6667-31b8-b49d-46ad100c27b0.ipa"
+          },
+          "size": 1796224,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1",
           "buildVersion": "67",
           "date": "2026-11-11T15:24:55Z",
