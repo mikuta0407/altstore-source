@@ -18,4 +18,4 @@ https://mikuta0407.github.io/altstore-source/source.json
 
 - `source.json`: ソース本体。GitHub Pages から配信します
 - `apps/<app>/`: アイコンとスクリーンショット
-- Releases: Apple が公証した ADP。タグ `<app>-<version>-<build>` ごとに `manifest.json`・`signature`・各 variant の ipa を置き、`source.json` の `assetURLs` から参照します
+- Releases: Apple が公証した ADP。タグ `<app>-<version>-<build>` ごとに `manifest.json`・`signature`・各 variant と各 delta(アップデート用の差分)の ipa を置き、`source.json` の `assetURLs` から参照します
