@@ -9,7 +9,8 @@
   "featuredApps": [
     "net.mikuta0407.mRemote",
     "net.mikuta0407.SubDeck",
-    "net.mikuta0407.np21ios"
+    "net.mikuta0407.np21ios",
+    "net.mikuta0407.halfrack"
   ],
   "apps": [
     {
@@ -375,6 +376,101 @@
         "privacy": {
           "NSBluetoothAlwaysUsageDescription": "Bluetooth MIDI 機器と接続するために使います。",
           "NSPhotoLibraryAddUsageDescription": "PC-98 の画面のスクリーンショットや録画を写真に保存するために使います。"
+        }
+      }
+    },
+    {
+      "name": "HalfRack",
+      "bundleIdentifier": "net.mikuta0407.halfrack",
+      "marketplaceID": "6850499061",
+      "developerName": "mikuta0407",
+      "subtitle": "ソフトウェア音源プレーヤー（MIDI 入力対応）",
+      "localizedDescription": "HalfRack は、iPhone・iPad でソフトウェア音源を鳴らすアプリです。\n\n主な機能\n・Standard MIDI File（.mid）の再生。曲の一覧、シーク、前後の曲への移動\n・USB・Bluetooth の MIDI 機器からの演奏。ウインドコントローラ向けの画面（音色、音量・ベロシティの固定、ピッチベンド、移調）\n・16 パートのレベルメーターとパートごとのオン・オフ・ソロ、移調、歌詞の表示\n・バックグラウンド再生\n・遅延の調整（出力バッファ、96 kHz での動作）\n\nご注意\nHalfRack には音源のプログラムやデータは入っていません。お持ちの製品から、S-YXG50・SGP2・SGP の DLL（とデータファイル）、または MU2000 の実機から吸い出した ROM を取り込んでお使いください。MU2000 の音源は MAME から移植したエミュレーションです（BSD 3-Clause）。\n\nYamaha、XG、MU2000、S-YXG50 はヤマハ株式会社の商標です。本アプリはヤマハ株式会社とは関係がなく、承認も受けていません。\n\nサポート: https://mikuta0407.github.io/altstore-source/apps/halfrack/",
+      "iconURL": "https://mikuta0407.github.io/altstore-source/apps/halfrack/icon.png",
+      "tintColor": "#66FACC",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://mikuta0407.github.io/altstore-source/apps/halfrack/screenshots/iphone/01-song.png",
+            "width": 1320,
+            "height": 2868
+          },
+          {
+            "imageURL": "https://mikuta0407.github.io/altstore-source/apps/halfrack/screenshots/iphone/02-parts.png",
+            "width": 1320,
+            "height": 2868
+          },
+          {
+            "imageURL": "https://mikuta0407.github.io/altstore-source/apps/halfrack/screenshots/iphone/03-lyrics.png",
+            "width": 1320,
+            "height": 2868
+          },
+          {
+            "imageURL": "https://mikuta0407.github.io/altstore-source/apps/halfrack/screenshots/iphone/04-wind.png",
+            "width": 1320,
+            "height": 2868
+          },
+          {
+            "imageURL": "https://mikuta0407.github.io/altstore-source/apps/halfrack/screenshots/iphone/05-settings.png",
+            "width": 1320,
+            "height": 2868
+          }
+        ],
+        "ipad": [
+          {
+            "imageURL": "https://mikuta0407.github.io/altstore-source/apps/halfrack/screenshots/ipad/01-song.png",
+            "width": 2064,
+            "height": 2752
+          },
+          {
+            "imageURL": "https://mikuta0407.github.io/altstore-source/apps/halfrack/screenshots/ipad/02-parts.png",
+            "width": 2064,
+            "height": 2752
+          },
+          {
+            "imageURL": "https://mikuta0407.github.io/altstore-source/apps/halfrack/screenshots/ipad/03-lyrics.png",
+            "width": 2064,
+            "height": 2752
+          },
+          {
+            "imageURL": "https://mikuta0407.github.io/altstore-source/apps/halfrack/screenshots/ipad/04-wind.png",
+            "width": 2064,
+            "height": 2752
+          },
+          {
+            "imageURL": "https://mikuta0407.github.io/altstore-source/apps/halfrack/screenshots/ipad/05-settings.png",
+            "width": 2064,
+            "height": 2752
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.1",
+          "buildVersion": "121",
+          "date": "2026-12-24T02:41:12Z",
+          "localizedDescription": "AltStore PAL での最初のリリースです。",
+          "downloadURL": "https://github.com/mikuta0407/altstore-source/releases/download/halfrack-1.1-121/manifest.json",
+          "assetURLs": {
+            "manifest": "https://github.com/mikuta0407/altstore-source/releases/download/halfrack-1.1-121/manifest.json",
+            "signature": "https://github.com/mikuta0407/altstore-source/releases/download/halfrack-1.1-121/signature",
+            "64eeb812-8abf-3ed4-90c6-6fa636a1c668": "https://github.com/mikuta0407/altstore-source/releases/download/halfrack-1.1-121/64eeb812-8abf-3ed4-90c6-6fa636a1c668.ipa",
+            "97bce912-7b32-38ee-9815-7f25266d8766": "https://github.com/mikuta0407/altstore-source/releases/download/halfrack-1.1-121/97bce912-7b32-38ee-9815-7f25266d8766.ipa",
+            "9cd0a3ed-ab9c-3557-a475-599733f1961d": "https://github.com/mikuta0407/altstore-source/releases/download/halfrack-1.1-121/9cd0a3ed-ab9c-3557-a475-599733f1961d.ipa",
+            "ae2820f7-b1d6-31ab-96fa-f98f8993ee22": "https://github.com/mikuta0407/altstore-source/releases/download/halfrack-1.1-121/ae2820f7-b1d6-31ab-96fa-f98f8993ee22.ipa"
+          },
+          "size": 505990,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "beta-reports-active",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "Bluetooth is used to connect Bluetooth MIDI instruments such as wind controllers."
         }
       }
     }

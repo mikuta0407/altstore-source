@@ -13,6 +13,7 @@ https://mikuta0407.github.io/altstore-source/source.json
 - [mRemote](https://github.com/mikuta0407/mRemote) — iPhone・iPad から RDP と SSH でつなぐアプリ
 - [SubDeck](https://github.com/mikuta0407/SubDeck) — Subsonic・Navidrome サーバーで音楽を聴くアプリ
 - [NP21i](https://github.com/mikuta0407/NP21i) — iPhone・iPad で動く PC-98 エミュレータ（MIDI 対応）
+- [HalfRack](https://mikuta0407.github.io/altstore-source/apps/halfrack/) — 手持ちのソフトウェア音源を鳴らす MIDI プレーヤー（MIDI 入力対応）
 
 ## 構成
 

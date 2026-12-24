@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HalfRack サポート / Support</title>
+<style>
+  :root { color-scheme: light dark; --fg: #1d1d1f; --bg: #fff; --muted: #555; --code: #f2f2f2; --accent: #0a7d60; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #eee; --bg: #121214; --muted: #aaa; --code: #222; --accent: #66facc; } }
+  body { font: 16px/1.7 -apple-system, "Hiragino Sans", sans-serif; color: var(--fg); background: var(--bg); max-width: 46rem; margin: 0 auto; padding: 1.5rem 16px 4rem; }
+  h1 { font-size: 1.6rem; margin-top: 2rem; } h2 { font-size: 1.15rem; margin-top: 1.8rem; }
+  a { color: var(--accent); } code, pre { background: var(--code); border-radius: 6px; }
+  code { padding: 0 .3em; } pre { padding: .8em 1em; overflow-x: auto; }
+  .muted { color: var(--muted); font-size: .9rem; } img.icon { width: 96px; height: 96px; border-radius: 22px; }
+  hr { border: 0; border-top: 1px solid var(--muted); opacity: .3; margin: 3rem 0; }
+</style>
+</head>
+<body>
+<img class="icon" src="icon.png" alt="">
+
+<h1>HalfRack サポート</h1>
+<p>HalfRack は、iPhone・iPad でソフトウェア音源を鳴らすアプリです。Standard MIDI File の再生、USB・Bluetooth の MIDI 機器（ウインドコントローラを含む）からの演奏、パートごとのレベルメーター・歌詞・移調の表示ができます。</p>
+
+<h2>インストール（AltStore PAL）</h2>
+<p>日本では <a href="https://altstore.io/">AltStore PAL</a> から入れられます。AltStore PAL の「ソース」→「＋」で次の URL を追加し、HalfRack を入れてください。</p>
+<pre>https://mikuta0407.github.io/altstore-source/source.json</pre>
+
+<h2>はじめに</h2>
+<p>HalfRack には音源のプログラムやデータは入っていません。お持ちの製品から、次のどれかを取り込んでください。</p>
+<ul>
+  <li>S-YXG50 の <code>syxg50.dll</code></li>
+  <li>SGP2 の <code>SGP2.DLL</code> とデータファイル（<code>.tbl</code>）、または SGP の <code>SGP.DLL</code> とデータファイル</li>
+  <li>MU2000 の実機から吸い出したファームウェアと波形 ROM（ZIP のまま取り込めます）</li>
+</ul>
+<ol>
+  <li>ファイル App →「この iPhone 内」/「この iPad 内」→ <b>HalfRack</b> にファイルを置くか、HalfRack の取り込みボタンから選びます。置いたファイルは自動で振り分けられます。</li>
+  <li>設定（スライダーのアイコン）→「Engine」で使う音源を選びます。</li>
+  <li>MIDI ファイル（<code>.mid</code>）を同じように置くと、曲の一覧に出ます。</li>
+</ol>
+
+<h2>お問い合わせ・不具合の報告</h2>
+<p><a href="https://github.com/mikuta0407/altstore-source/issues">GitHub の Issues</a> に、タイトルに「HalfRack」と入れてお書きください。iOS のバージョン、機種、使っている音源、何をしたらどうなったかを書いていただけると助かります。音源ファイルや ROM の入手についてはお答えできません。</p>
+<p><a href="privacy.html">プライバシーポリシー</a></p>
+
+<hr>
+
+<h1 lang="en">HalfRack Support</h1>
+<div lang="en">
+<p>HalfRack runs a software sound module on your iPhone or iPad: Standard MIDI File playback, live MIDI input from USB and Bluetooth MIDI instruments (wind controllers included), and a front panel with part meters, lyrics and transposition.</p>
+
+<h2>Install (AltStore PAL)</h2>
+<p>In Japan, HalfRack is available through <a href="https://altstore.io/">AltStore PAL</a>. In AltStore PAL, go to Sources &gt; "+", add this URL and install HalfRack:</p>
+<pre>https://mikuta0407.github.io/altstore-source/source.json</pre>
+
+<h2>Getting started</h2>
+<p>HalfRack contains no sound engine code or data. Import one of these from your own copy:</p>
+<ul>
+  <li><code>syxg50.dll</code> from S-YXG50</li>
+  <li><code>SGP2.DLL</code> with its data files (<code>.tbl</code>), or <code>SGP.DLL</code> with its data files</li>
+  <li>the firmware and wave ROMs dumped from your own MU2000 (a ZIP can be imported as is)</li>
+</ul>
+<ol>
+  <li>Put the files in Files &gt; On My iPhone / iPad &gt; <b>HalfRack</b>, or pick them with HalfRack's import button. They are sorted into place automatically.</li>
+  <li>Choose the engine in Settings (the slider icon) &gt; Engine.</li>
+  <li>MIDI files (<code>.mid</code>) put there the same way appear in the song list.</li>
+</ol>
+
+<h2>Contact and bug reports</h2>
+<p>Open an issue on <a href="https://github.com/mikuta0407/altstore-source/issues">GitHub</a> with "HalfRack" in the title. Please include the iOS version, the device, the engine, and what you did and what happened. We cannot help with obtaining engine files or ROMs.</p>
+<p><a href="privacy.html">Privacy policy</a></p>
+</div>
+
+<p class="muted">Yamaha, XG, MU2000 and S-YXG50 are trademarks of Yamaha Corporation. HalfRack is not affiliated with or endorsed by Yamaha. The MU2000 engine is an emulation ported from MAME (BSD 3-Clause).</p>
+</body>
+</html>
